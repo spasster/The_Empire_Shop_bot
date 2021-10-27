@@ -9,8 +9,8 @@ class process:
 
 
     def check_qiwi():
-        QIWI_TOKEN = '***REMOVED***'
-        QIWI_ACCOUNT = '+***REMOVED***'
+        QIWI_TOKEN = 'xxx'
+        QIWI_ACCOUNT = 'xxx'
         s = requests.Session()
         s.headers['authorization'] = 'Bearer ' + QIWI_TOKEN
         parameters = {'tie_fig': '500',
