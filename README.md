@@ -22,7 +22,7 @@ pip install pyTelegramBotAPI requests
 python main.py
 ```
 
-The bot token is set in `main.py` and the QIWI credentials in `plata.py`. Replace them with your own values before running.
+Set the environment variables before running: `BOT_TOKEN` (Telegram bot token), and optionally `QIWI_TOKEN` and `QIWI_ACCOUNT` for payments.
 
 ## Structure
 
