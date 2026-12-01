@@ -1,3 +1,5 @@
+import os
+
 import telebot
 from telebot import types
 
@@ -6,7 +8,7 @@ import shop_bd
 from shop_bd import user
 
 first_prod = None
-token = "***REMOVED***"
+token = os.environ["BOT_TOKEN"]
 zero = 0
 bot = telebot.TeleBot(token)
 
@@ -67,8 +69,8 @@ def oplata(message):
         conn = sqlite3.connect('db.db')
         c = conn.cursor()
 
-        QIWI_TOKEN = '***REMOVED***'
-        QIWI_ACCOUNT = '***REMOVED***'
+        QIWI_TOKEN = os.environ.get("QIWI_TOKEN", "")
+        QIWI_ACCOUNT = os.environ.get("QIWI_ACCOUNT", "")
 
         s = requests.Session()
         s.headers['authorization'] = 'Bearer ' + QIWI_TOKEN
